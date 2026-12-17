@@ -1,0 +1,6 @@
+my_project_environment/
+__pycache__/
+*.pyc
+temp_*.xlsx
+uploads/*
+reports/*
